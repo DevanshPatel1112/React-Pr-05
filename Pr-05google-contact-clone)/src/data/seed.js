@@ -1,0 +1,17 @@
+export const SEED = [
+  { id: 1, first: 'Rohan', last: 'Patil', email: 'rohan.patil@gmail.com', phone: '+91 91234 56011', company: 'Infosys', label: 'Home' },
+  { id: 2, first: 'Ananya', last: 'Verma', email: 'ananya.verma@outlook.com', phone: '+91 90000 12345', company: 'TCS', label: 'Work' },
+  { id: 3, first: 'Kiran', last: 'Sharma', email: 'kiran.sharma@yahoo.com', phone: '+91 88812 34567', company: 'Wipro', label: 'Mobile' },
+  { id: 4, first: 'Priya', last: 'Kulkarni', email: 'priya.kulkarni@gmail.com', phone: '+91 77777 22222', company: 'HCL', label: 'Work' },
+  { id: 5, first: 'Varun', last: 'Desai', email: 'varun.desai@gmail.com', phone: '+91 99001 23456', company: 'Zomato', label: 'Mobile' },
+  { id: 6, first: 'Sneha', last: 'Nair', email: 'sneha.nair@gmail.com', phone: '+91 80001 11223', company: 'Flipkart', label: 'Home' },
+  { id: 7, first: 'Vivaan', last: 'Reddy', email: 'vivaan.reddy@icloud.com', phone: '+91 70001 55667', company: 'Paytm', label: 'Work' },
+  { id: 8, first: 'Ishika', last: 'Kumar', email: 'ishika.k@gmail.com', phone: '+91 91234 56789', company: 'BYJU\'s', label: 'Mobile' },
+  { id: 9, first: 'Aarav', last: 'Mehta', email: 'aarav.mehta@gmail.com', phone: '+91 82233 44556', company: 'Nykaa', label: 'Home' },
+  { id: 10, first: 'Lakshmi', last: 'Shah', email: 'lakshmi.shah@gmail.com', phone: '+91 93344 55667', company: 'OYO', label: 'Work' },
+  { id: 11, first: 'Devansh', last: 'Bhatt', email: 'devansh.bhatt@gmail.com', phone: '+91 94455 66778', company: 'Swiggy', label: 'Mobile' },
+  { id: 12, first: 'Charu', last: 'Kapoor', email: 'charu.kapoor@outlook.com', phone: '+91 95566 77889', company: 'HDFC', label: 'Work' },
+  { id: 13, first: 'Tanvi', last: 'Agarwal', email: 'tanvi.agarwal@gmail.com', phone: '+91 96677 88990', company: 'Reliance', label: 'Home' },
+  { id: 14, first: 'Neil', last: 'Joshi', email: 'neil.joshi@gmail.com', phone: '+91 97788 99001', company: 'Sun Pharma', label: 'Mobile' },
+  { id: 15, first: 'Kabir', last: 'Singh', email: 'kabir.singh@gmail.com', phone: '+91 98899 00112', company: 'ONGC', label: 'Work' },
+];
